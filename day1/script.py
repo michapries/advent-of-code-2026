@@ -5,12 +5,13 @@ import math
 
 def get_input(testinput=0):
     filename = 'input.txt' if testinput == 0 else f'testinput{testinput}.txt'
-    with open(f'./day{1}/{filename}', 'r') as input:
+    with open(f'./day1/{filename}', 'r') as input:
         return input.readlines()
             
 
 def part1():
-    return
+    input = get_input()
+    print(input)
 
 
 def part2():
